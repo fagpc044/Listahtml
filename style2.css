@@ -1,0 +1,12 @@
+.borda {
+  width: 400px;
+  height: 250px;
+  text-align: center;
+  border-radius: 12px;
+  background-color: #ffffff;
+  margin: auto;
+}
+
+body {
+  background-color: rgb(164, 67, 255);
+}
